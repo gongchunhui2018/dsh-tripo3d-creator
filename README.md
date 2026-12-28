@@ -12,32 +12,51 @@
 
 环境要求：
 
-- DSH `0.4.0-rc.1` 或兼容版本
+- DSH `0.4.0-rc.1` 或兼容版本（桌面版或 CLI 版）
 - Node.js ≥ 24
-- 已安装 `tripo-cli`（验证版本 0.11.6）。可以直接在 Tripo 开发者平台安装，或使用 `npm install -g tripo-cli@latest`
-- Tripo API 钱包有余额；首次使用可以在插件的悬浮卡内通过 Tripo 官方设备授权登录
+- 已安装 `tripo-cli`（验证版本 0.11.6）。可以执行 `npm install -g tripo-cli@latest`，也可以从 Tripo 开发者平台安装；命令行程序名为 `tripo`
+- Tripo 账号。首次使用可以在插件卡片内通过 Tripo 官方设备授权登录；真正提交生成/编辑需要 Tripo API 钱包有余额
 
-### 从 GitHub 安装
+> Tripo 的 Studio 订阅和这里使用的 API 钱包是两回事，请确保 API 钱包有可用积分。如果刚安装完 `tripo-cli` 后插件提示找不到它，重启 DSH 让它读取新的 PATH。
+
+### 方式一：DSH 插件页（推荐）
+
+1. 打开 DSH，进入 **插件（Plugins）** 页面。
+2. 点击 **添加插件**，在输入框填入：
+   - `https://github.com/gongchunhui2018/dsh-tripo3d-creator`
+   - 或 `github:gongchunhui2018/dsh-tripo3d-creator`
+3. 点击 **安装**。完成后如果出现 **立即启用**，点击它；否则在插件列表中确认 **@gongch/Tripo3D Creator** 已启用。
+4. 如果输入框上方的卡片或右侧 3D 查看器没有出现，重启 DSH。
+5. 新建会话，在模式/预设中选择 **@gongch/Tripo3D Creator**。
+
+### 方式二：命令行
+
+需要 `dsh` 命令在 PATH 中。`<profile>` 填当前使用的 profile（Web 版通常为 `web`，Desktop 版通常为 `desktop`）：
 
 ```bash
 dsh plugin --profile <profile> add "github:gongchunhui2018/dsh-tripo3d-creator"
 ```
 
-该命令默认安装 `main` 分支的当前版本（AGPL-3.0-only）。历史 v1.0.0 的 MIT 发布包和公开历史已下架（已获得的副本仍可按 MIT 使用）；不要将 v1.1.0 及以后版本当作 MIT 使用。
+该命令默认安装 `main` 分支的当前版本（AGPL-3.0-only）。历史 v1.0.0 的 MIT 发布包和公开历史已下架（已获得的副本仍可按 MIT 使用）；不要将 v1.1.0 及以后版本当作 MIT 使用。安装或更新后如果卡片或查看器没有出现，重启 DSH。
 
-`<profile>` 使用你正在运行的 DSH profile 名称，例如 Web 版通常是 `web`，Desktop 版通常是 `desktop`。也可以在 DSH 的“插件”页面通过“添加插件”安装并启用 **@gongch/Tripo3D Creator**。
+### 方式三：发布包
 
-### 从发布包安装
-
-从 [Releases](https://github.com/gongchunhui2018/dsh-tripo3d-creator/releases) 下载 `.tgz` 发布包后，在 DSH 的“插件”页面选择本地插件文件/目录，或执行：
+从 [Releases](https://github.com/gongchunhui2018/dsh-tripo3d-creator/releases) 下载 `.tgz` 发布包后，在 **插件 → 添加插件** 中选择 tarball，或执行：
 
 ```bash
 dsh plugin --profile <profile> add /path/to/gongch-dsh-tripo3d-creator-1.1.0.tgz
 ```
 
-npm 包名预留为 `@gongch/dsh-tripo3d-creator`；npm 发布状态见 [Releases](https://github.com/gongchunhui2018/dsh-tripo3d-creator/releases)。
+npm 包名预留为 `@gongch/dsh-tripo3d-creator`；当前仅通过 GitHub 和 GitHub Releases 分发，npm 发布状态见 [Releases](https://github.com/gongchunhui2018/dsh-tripo3d-creator/releases)。
 
-安装或更新后，如果右侧 3D 查看器或输入框上方的卡片没有出现，请重启 DSH。
+## 第一次体验
+
+可以先免费体验估价和查看器，不必立刻消耗积分：
+
+1. 新建 **@gongch/Tripo3D Creator** 会话，输入一条生成需求，例如“用 Tripo 生成一只青花瓷风格的中华田园犬”。Agent 会先调用 `tripo_wb_quote`，在输入框上方弹出报价卡。
+2. 在卡片中切换模型（v3.1 / v3.5 / P2）、贴图与 PBR，价格会免费重新估价。**点击“确认”只会把报价信息填入输入框，不会自动发送，也不会扣费**；关闭卡片即可放弃。
+3. 已登录且 API 钱包有余额时，发送填好报价的信息后会弹出 DSH 原生审批；点击“允许一次”才会真正提交并消耗 Tripo 积分。未登录时可先在卡片内登录；未登录的预估报价不能提交。
+4. 生成成功后右侧会自动打开 3D 查看器，可旋转、缩放、重置和下载 GLB。之后可以继续让 Agent 做重新贴图、格式转换、减面、UV、绑定检测、绑定、预设动画、分割、补洞或智能分割；编辑报价出现时会先在右侧展示来源模型。
 
 演示视频可在 [Releases](https://github.com/gongchunhui2018/dsh-tripo3d-creator/releases) 中查看或下载。
 
