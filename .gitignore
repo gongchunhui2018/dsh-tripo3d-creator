@@ -1,0 +1,5 @@
+node_modules/
+.tripo-wb/
+tripo-artifacts/
+.DS_Store
+*.log

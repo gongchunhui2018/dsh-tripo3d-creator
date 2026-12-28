@@ -1,0 +1,87 @@
+{
+  "name": "@gongch/dsh-tripo3d-creator",
+  "version": "1.1.0",
+  "private": false,
+  "type": "module",
+  "description": "Unofficial Tripo3D plugin for DSH: a trustworthy Tripo CLI workbench with free quotes, explicit native approval, generation and post-processing operations, live conversation cards, and an automatic right-side 3D viewer with before-edit preview.",
+  "author": {
+    "name": "Gongch",
+    "url": "https://github.com/gongchunhui2018"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gongchunhui2018/dsh-tripo3d-creator.git"
+  },
+  "homepage": "https://github.com/gongchunhui2018/dsh-tripo3d-creator#readme",
+  "bugs": {
+    "url": "https://github.com/gongchunhui2018/dsh-tripo3d-creator/issues"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "tripo",
+    "tripo3d",
+    "3d",
+    "glb",
+    "model-generation"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./runtime": "./runtime.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "bin": {
+    "tripo-wb": "./bin/tripo-wb.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "skills",
+    "docs",
+    "assets",
+    "vendor",
+    "runtime.js",
+    "client.js",
+    "index.js",
+    "cordis.patch.yml",
+    "locale",
+    "icon.svg",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE",
+    "NOTICE",
+    "TRADEMARK.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-api-gateway",
+        "@deepseek-ai/dsh-api-remotes",
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-ui-tool",
+        "@deepseek-ai/dsh-client-ui-sidebar-right"
+      ]
+    }
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=24",
+    "dsh": "^0.4.0-rc.1"
+  },
+  "license": "AGPL-3.0-only"
+}

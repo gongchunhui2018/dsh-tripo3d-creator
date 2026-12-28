@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "@gongch/Tripo3D Creator",
+    "description": "Unofficial Tripo3D plugin for DSH: a trustworthy Tripo CLI 3D workbench for generation, re-texturing, format conversion, decimation, UV unwrap, rig-check, rigging, preset animation retargeting, mesh segmentation, mesh completion and smart segmentation, with a session-scoped floating quote/progress card above the composer and an automatic right-side GLB viewer after a validated success.",
+    "detail": "Estimate for free, confirm in words, then approve once in DSH's native approval panel. When Tripo CLI provides no numeric estimate, the approval clearly says the cost is unknown and settles on task completion; smart segmentation has no dry-run and is explicitly labelled with Tripo's documented list price. When an edit quote has a source GLB, the right-side viewer first opens it as the 'before editing' model and switches to the new result after success. Rig-check results (riggable and recommended body type) and smart-segmentation part labels appear on the card. One task id maps to one persistent dock card; rejections and uncertain submissions are handled honestly."
+  }
+}
