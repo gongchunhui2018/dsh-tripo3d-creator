@@ -2,7 +2,7 @@
 
 > 非官方社区插件，与 Tripo 无隶属关系。
 
-> **作者与来源**：由 **Gongch** 原创开发，原始仓库为 [gongchunhui2018/dsh-tripo3d-creator](https://github.com/gongchunhui2018/dsh-tripo3d-creator)。从 **v1.1.0** 起以 **AGPL-3.0-only** 发布（[v1.0.0 历史版本为 MIT](CHANGELOG.md)）。分发修改版或提供网络服务须保留署名、标注修改并开放对应源代码；请勿去掉作者与来源后改名发布。详见[品牌与署名规则](TRADEMARK.md)。
+> **作者与来源**：由 **Gongch** 原创开发，原始仓库为 [gongchunhui2018/dsh-tripo3d-creator](https://github.com/gongchunhui2018/dsh-tripo3d-creator)。从 **v1.1.0** 起以 **AGPL-3.0-only** 发布（[v1.0.0 曾按 MIT 发布，现已下架，已分发副本仍受 MIT 约束](CHANGELOG.md)）。分发修改版或提供网络服务须保留署名、标注修改并开放对应源代码；请勿去掉作者与来源后改名发布。详见[品牌与署名规则](TRADEMARK.md)。
 
 `@gongch/dsh-tripo3d-creator`（模式显示名 **@gongch/Tripo3D Creator**）是一个**不隐藏任何 Tripo CLI 结果**的薄封装与持久化账本。它把“免费估价 → 用户明确批准 → 只提交一次 → 按任务 ID 查询 → 对账 → 下载 → 校验产物”固化成可测试的状态机。
 
@@ -23,7 +23,7 @@
 dsh plugin --profile <profile> add "github:gongchunhui2018/dsh-tripo3d-creator"
 ```
 
-该命令默认安装 `main` 分支的当前版本（AGPL-3.0-only）。历史版本 v1.0.0 仍可按 MIT 使用；不要将 v1.1.0 及以后版本当作 MIT 使用。
+该命令默认安装 `main` 分支的当前版本（AGPL-3.0-only）。历史 v1.0.0 的 MIT 发布包和公开历史已下架（已获得的副本仍可按 MIT 使用）；不要将 v1.1.0 及以后版本当作 MIT 使用。
 
 `<profile>` 使用你正在运行的 DSH profile 名称，例如 Web 版通常是 `web`，Desktop 版通常是 `desktop`。也可以在 DSH 的“插件”页面通过“添加插件”安装并启用 **@gongch/Tripo3D Creator**。
 
@@ -324,7 +324,7 @@ npm test
 - 分发修改版时，必须保留版权、作者、许可证和来源声明，明确标注已作修改，并按 AGPL-3.0 提供相应源代码。
 - 修改后通过网络向用户提供服务时，也须向这些用户提供对应源代码的获取方式（AGPL 第 13 条）。
 - AGPL 允许修改、fork 和再分发，但不得去掉作者与来源后把代码说成自己的原创。本项目的名称、图标和作者标识用于表明来源，详见[品牌与署名规则](TRADEMARK.md)。
-- **v1.0.0 是按 MIT 发布的**，该版本及其副本仍可按 MIT 使用；许可证不能追溯变更。v1.0.0 不包含本页所述的新许可条款。
+- **v1.0.0 曾按 MIT 发布**，但已于 2026-12-29 下架；公开仓库和 Release 不再提供该版本，已分发的副本仍可按 MIT 使用，许可证不能追溯变更。v1.0.0 不包含本页所述的新许可条款。
 - 许可证保护的是具体代码，不能阻止他人独立实现相似功能。
 
 第三方组件和商标声明见 [NOTICE](NOTICE)。

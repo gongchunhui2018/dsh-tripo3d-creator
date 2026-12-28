@@ -4,7 +4,7 @@
 
 License and provenance update; no functional behavior changes.
 
-- Relicense this and future releases under GNU AGPL-3.0-only. The previously published v1.0.0 remains available under the MIT License.
+- Relicense this and future releases under GNU AGPL-3.0-only. The previously published v1.0.0 was MIT-licensed; its Release, tag, and public Git history were subsequently withdrawn on 2026-12-29. Copies already distributed remain under MIT.
 - Add copyright and `SPDX-License-Identifier: AGPL-3.0-only` headers to all original source, test, CLI, client, and viewer files.
 - Expand NOTICE and README with author, original-project, and modified-distribution attribution requirements.
 - Add TRADEMARK.md with brand and attribution rules, and add automated tests for the license and origin headers.
